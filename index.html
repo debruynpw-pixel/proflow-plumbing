@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ProFlow Plumbing — 24/7 Emergency Plumbers USA</title>
+<meta name="description" content="ProFlow Plumbing — licensed, insured 24/7 emergency plumbers. Leak repair, drain cleaning, water heaters, repiping & more. Fast, honest, upfront pricing.">
+<style>
+  :root{
+    --navy:#061a33;
+    --navy-2:#0a2647;
+    --navy-3:#0e3a6b;
+    --cyan:#1ec8ff;
+    --cyan-2:#0ea5e9;
+    --chrome:#cfd8e3;
+    --chrome-2:#9fb3c8;
+    --ink:#eaf4ff;
+    --muted:#9bb3cc;
+    --orange:#ff6b35;
+    --green:#25d366;
+    --card:rgba(255,255,255,.04);
+    --line:rgba(120,180,255,.16);
+    --shadow:0 18px 50px -20px rgba(0,0,0,.7);
+    --grad-cyan:linear-gradient(135deg,#1ec8ff 0%,#0ea5e9 60%,#0e3a6b 100%);
+    --grad-chrome:linear-gradient(180deg,#f4f8ff 0%,#cfd8e3 45%,#7e94ab 55%,#cfd8e3 100%);
+    --r:18px;
+    --maxw:1180px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+    background:var(--navy);
+    color:var(--ink);
+    overflow-x:hidden;
+    line-height:1.6;
+  }
+  h1,h2,h3{line-height:1.1;font-weight:800;letter-spacing:-.02em}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%}
+  section{position:relative}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--cyan);
+    padding:7px 14px;border:1px solid var(--line);border-radius:999px;
+    background:rgba(30,200,255,.06);
+  }
+  .eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 0 rgba(30,200,255,.6);animation:pulse 2s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(30,200,255,.55)}70%{box-shadow:0 0 0 12px rgba(30,200,255,0)}100%{box-shadow:0 0 0 0 rgba(30,200,255,0)}}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:15px 26px;border-radius:999px;font-weight:700;font-size:1rem;
+    cursor:pointer;border:none;transition:transform .25s,box-shadow .25s,background .25s;
+    will-change:transform;
+  }
+  .btn-primary{background:var(--grad-cyan);color:#021423;box-shadow:0 12px 30px -8px rgba(30,200,255,.5)}
+  .btn-primary:hover{transform:translateY(-3px);box-shadow:0 18px 40px -8px rgba(30,200,255,.7)}
+  .btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+  .btn-ghost:hover{border-color:var(--cyan);background:rgba(30,200,255,.07);transform:translateY(-3px)}
+  .btn-orange{background:linear-gradient(135deg,#ff8a5c,#ff6b35);color:#1a0a02;box-shadow:0 12px 30px -8px rgba(255,107,53,.55)}
+  .btn-orange:hover{transform:translateY(-3px);box-shadow:0 18px 40px -8px rgba(255,107,53,.75)}
+
+  /* ===== NAV ===== */
+  header.nav{
+    position:fixed;top:0;left:0;right:0;z-index:60;
+    transition:background .35s,backdrop-filter .35s,box-shadow .35s,padding .35s;
+    padding:18px 0;
+  }
+  header.nav.scrolled{
+    background:rgba(6,26,51,.82);backdrop-filter:blur(14px);
+    box-shadow:0 8px 30px -12px rgba(0,0,0,.6);padding:11px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}
+  .logo{display:flex;align-items:center;gap:11px;font-weight:800;font-size:1.22rem;letter-spacing:-.02em}
+  .logo .mark{width:40px;height:40px;flex:0 0 40px}
+  .logo b{color:var(--cyan)}
+  .nav-links{display:flex;align-items:center;gap:30px}
+  .nav-links a{font-size:.95rem;color:var(--chrome);font-weight:600;position:relative;transition:color .2s}
+  .nav-links a::after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:0;background:var(--cyan);transition:width .25s}
+  .nav-links a:hover{color:var(--ink)}
+  .nav-links a:hover::after{width:100%}
+  .nav-cta{display:flex;align-items:center;gap:14px}
+  .nav-phone{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--ink)}
+  .nav-phone svg{color:var(--cyan)}
+  .burger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px}
+  .burger span{width:26px;height:2px;background:var(--ink);transition:.3s}
+
+  /* ===== HERO ===== */
+  .hero{min-height:100vh;display:flex;align-items:center;padding:140px 0 90px;overflow:hidden}
+  .hero-bg{position:absolute;inset:0;z-index:0;overflow:hidden}
+  .hero-bg::before{content:"";position:absolute;inset:0;background:
+     radial-gradient(900px 500px at 78% 18%,rgba(30,200,255,.18),transparent 60%),
+     radial-gradient(700px 600px at 12% 85%,rgba(14,58,107,.55),transparent 60%),
+     linear-gradient(180deg,#061a33 0%,#06182f 55%,#04101f 100%);}
+  .hero-grid{position:absolute;inset:0;opacity:.5;
+     background-image:linear-gradient(rgba(120,180,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(120,180,255,.06) 1px,transparent 1px);
+     background-size:54px 54px;mask-image:radial-gradient(circle at 60% 40%,#000 30%,transparent 78%)}
+  .hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;width:100%}
+  .hero h1{font-size:clamp(2.4rem,5.4vw,4rem);margin:22px 0 18px}
+  .hero h1 .grad{background:var(--grad-cyan);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p.lead{font-size:1.15rem;color:var(--chrome);max-width:560px;margin-bottom:30px}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-trust{display:flex;gap:26px;margin-top:34px;flex-wrap:wrap}
+  .hero-trust .t{display:flex;align-items:center;gap:9px;font-size:.9rem;color:var(--chrome-2);font-weight:600}
+  .hero-trust .t svg{color:var(--cyan);flex:0 0 auto}
+  .hero-visual{position:relative;height:480px}
+
+  /* ===== EMERGENCY STRIP ===== */
+  .estrip{background:linear-gradient(90deg,#ff6b35,#ff8a5c);color:#1a0a02;position:relative;z-index:3;overflow:hidden}
+  .estrip .wrap{display:flex;align-items:center;justify-content:center;gap:18px;padding:13px 24px;flex-wrap:wrap;text-align:center}
+  .estrip b{font-weight:800}
+  .estrip a{font-weight:800;text-decoration:underline;text-underline-offset:3px}
+  .estrip .ico{display:inline-flex;animation:ring 1.4s ease-in-out infinite}
+  @keyframes ring{0%,100%{transform:rotate(0)}10%,30%{transform:rotate(-14deg)}20%,40%{transform:rotate(14deg)}}
+
+  /* ===== SECTION SHELL ===== */
+  .sec{padding:100px 0}
+  .sec-head{text-align:center;max-width:680px;margin:0 auto 60px}
+  .sec-head h2{font-size:clamp(1.9rem,3.8vw,2.9rem);margin:16px 0 14px}
+  .sec-head p{color:var(--chrome);font-size:1.08rem}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(38px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
+  .reveal.d4{transition-delay:.32s}.reveal.d5{transition-delay:.40s}.reveal.d6{transition-delay:.48s}
+
+  /* ===== STATS ===== */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px 22px;text-align:center;position:relative;overflow:hidden}
+  .stat::before{content:"";position:absolute;inset:0;background:var(--grad-cyan);opacity:0;transition:opacity .35s}
+  .stat:hover::before{opacity:.07}
+  .stat .num{font-size:2.6rem;font-weight:800;background:var(--grad-cyan);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .stat .lbl{color:var(--chrome-2);font-weight:600;font-size:.92rem;margin-top:6px}
+
+  /* ===== SERVICES ===== */
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .svc{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+    padding:30px;position:relative;overflow:hidden;transition:transform .35s,border-color .35s,box-shadow .35s;
+  }
+  .svc::after{content:"";position:absolute;left:0;top:0;height:3px;width:0;background:var(--grad-cyan);transition:width .4s}
+  .svc:hover{transform:translateY(-8px);border-color:rgba(30,200,255,.4);box-shadow:var(--shadow)}
+  .svc:hover::after{width:100%}
+  .svc .ic{width:62px;height:62px;border-radius:15px;display:grid;place-items:center;margin-bottom:20px;
+     background:linear-gradient(160deg,rgba(30,200,255,.18),rgba(14,58,107,.25));border:1px solid var(--line)}
+  .svc .ic svg{width:32px;height:32px;color:var(--cyan)}
+  .svc h3{font-size:1.22rem;margin-bottom:10px}
+  .svc p{color:var(--chrome-2);font-size:.95rem}
+  .svc.emergency{border-color:rgba(255,107,53,.35);background:linear-gradient(160deg,rgba(255,107,53,.08),rgba(255,107,53,.02))}
+  .svc.emergency .ic{background:linear-gradient(160deg,rgba(255,107,53,.22),rgba(255,107,53,.05));border-color:rgba(255,107,53,.3)}
+  .svc.emergency .ic svg{color:var(--orange)}
+  .svc.emergency::after{background:linear-gradient(90deg,#ff8a5c,#ff6b35)}
+  .svc .tag{position:absolute;top:18px;right:18px;font-size:.66rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--orange);border:1px solid rgba(255,107,53,.4);padding:4px 9px;border-radius:999px}
+
+  /* ===== WHY / SPLIT ===== */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
+  .why-list{display:flex;flex-direction:column;gap:22px;margin-top:28px}
+  .why-item{display:flex;gap:16px;align-items:flex-start}
+  .why-item .wi{width:48px;height:48px;flex:0 0 48px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(160deg,rgba(30,200,255,.16),rgba(14,58,107,.2));border:1px solid var(--line)}
+  .why-item .wi svg{width:24px;height:24px;color:var(--cyan)}
+  .why-item h4{font-size:1.08rem;margin-bottom:3px}
+  .why-item p{color:var(--chrome-2);font-size:.93rem}
+  .visual-card{position:relative;border-radius:24px;overflow:hidden;border:1px solid var(--line);background:var(--navy-2);min-height:430px;box-shadow:var(--shadow)}
+
+  /* ===== PROCESS ===== */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;position:relative}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px 24px;position:relative}
+  .step .n{font-size:.85rem;font-weight:800;color:var(--cyan);letter-spacing:.1em}
+  .step h4{font-size:1.15rem;margin:10px 0 8px}
+  .step p{color:var(--chrome-2);font-size:.92rem}
+  .step .sic{width:54px;height:54px;border-radius:14px;display:grid;place-items:center;margin-bottom:16px;background:var(--grad-cyan)}
+  .step .sic svg{width:27px;height:27px;color:#021423}
+
+  /* ===== TESTIMONIALS ===== */
+  .tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .tcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px;position:relative}
+  .tcard .stars{color:#ffc23d;margin-bottom:14px;letter-spacing:2px}
+  .tcard p{color:var(--ink);font-style:italic;margin-bottom:18px}
+  .tcard .who{display:flex;align-items:center;gap:12px}
+  .tcard .av{width:44px;height:44px;border-radius:50%;background:var(--grad-cyan);display:grid;place-items:center;font-weight:800;color:#021423}
+  .tcard .who b{display:block;font-size:.95rem}
+  .tcard .who span{font-size:.82rem;color:var(--chrome-2)}
+
+  /* ===== CONTACT / CRM FORM ===== */
+  .contact{background:linear-gradient(180deg,#04101f,#061a33)}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+  .form-card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:36px;box-shadow:var(--shadow)}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .field{margin-bottom:16px}
+  .field label{display:block;font-size:.84rem;font-weight:700;color:var(--chrome);margin-bottom:7px}
+  .field input,.field select,.field textarea{
+    width:100%;padding:13px 15px;border-radius:12px;border:1px solid var(--line);
+    background:rgba(255,255,255,.04);color:var(--ink);font-size:.96rem;font-family:inherit;transition:border .2s,box-shadow .2s;
+  }
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 0 3px rgba(30,200,255,.15)}
+  .field textarea{resize:vertical;min-height:96px}
+  .field select option{background:var(--navy-2)}
+  .form-ok{display:none;text-align:center;padding:30px 10px}
+  .form-ok.show{display:block;animation:pop .5s}
+  @keyframes pop{from{transform:scale(.85);opacity:0}to{transform:scale(1);opacity:1}}
+  .form-ok .ok-ic{width:74px;height:74px;border-radius:50%;background:rgba(37,211,102,.15);border:2px solid var(--green);display:grid;place-items:center;margin:0 auto 18px}
+  .contact-info{display:flex;flex-direction:column;gap:22px}
+  .ci-item{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+  .ci-item .cii{width:50px;height:50px;flex:0 0 50px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(160deg,rgba(30,200,255,.16),rgba(14,58,107,.2));border:1px solid var(--line)}
+  .ci-item .cii svg{width:24px;height:24px;color:var(--cyan)}
+  .ci-item b{display:block;font-size:1.02rem}
+  .ci-item span{color:var(--chrome-2);font-size:.92rem}
+
+  /* ===== FOOTER ===== */
+  footer{background:#04101f;border-top:1px solid var(--line);padding:60px 0 30px}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px;margin-bottom:40px}
+  .foot-grid h5{font-size:1rem;margin-bottom:16px;color:var(--ink)}
+  .foot-grid a,.foot-grid p{display:block;color:var(--chrome-2);font-size:.92rem;margin-bottom:10px;transition:color .2s}
+  .foot-grid a:hover{color:var(--cyan)}
+  .foot-bottom{border-top:1px solid var(--line);padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--chrome-2);font-size:.85rem}
+  .foot-bottom .admin-link{cursor:pointer;color:var(--chrome-2)}
+  .foot-bottom .admin-link:hover{color:var(--cyan)}
+
+  /* ===== WHATSAPP FLOAT ===== */
+  .wa-float{
+    position:fixed;right:22px;bottom:22px;z-index:80;
+    width:62px;height:62px;border-radius:50%;background:var(--green);
+    display:grid;place-items:center;box-shadow:0 14px 34px -8px rgba(37,211,102,.6);
+    cursor:pointer;transition:transform .25s;
+  }
+  .wa-float:hover{transform:scale(1.08)}
+  .wa-float svg{width:34px;height:34px;color:#fff}
+  .wa-float::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--green);animation:wapulse 2.2s ease-out infinite;z-index:-1}
+  @keyframes wapulse{0%{transform:scale(1);opacity:.6}100%{transform:scale(1.9);opacity:0}}
+  .wa-badge{position:absolute;top:-4px;right:-4px;width:22px;height:22px;border-radius:50%;background:var(--orange);color:#fff;font-size:.72rem;font-weight:800;display:grid;place-items:center;border:2px solid #04101f}
+  .wa-pop{
+    position:fixed;right:22px;bottom:96px;z-index:80;width:300px;max-width:calc(100vw - 44px);
+    background:#0b1f38;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);
+    overflow:hidden;transform:translateY(20px) scale(.96);opacity:0;pointer-events:none;transition:.3s;
+  }
+  .wa-pop.show{transform:none;opacity:1;pointer-events:auto}
+  .wa-pop .wa-top{background:var(--green);padding:16px 18px;display:flex;align-items:center;gap:12px;color:#062a14}
+  .wa-pop .wa-top .av{width:42px;height:42px;border-radius:50%;background:#fff;display:grid;place-items:center}
+  .wa-pop .wa-top b{font-size:1rem;color:#fff}
+  .wa-pop .wa-top span{font-size:.78rem;color:rgba(255,255,255,.85)}
+  .wa-pop .wa-body{padding:18px}
+  .wa-pop .bubble{background:rgba(255,255,255,.06);border-radius:0 12px 12px 12px;padding:12px 14px;font-size:.9rem;color:var(--chrome);margin-bottom:14px}
+  .wa-pop .wa-send{display:flex;align-items:center;justify-content:center;gap:9px;background:var(--green);color:#fff;font-weight:700;padding:12px;border-radius:12px;width:100%}
+
+  /* ===== ADMIN MODAL (CRM) ===== */
+  .modal{position:fixed;inset:0;z-index:120;background:rgba(2,8,18,.78);backdrop-filter:blur(6px);display:none;align-items:flex-start;justify-content:center;padding:40px 20px;overflow:auto}
+  .modal.show{display:flex}
+  .modal-card{width:100%;max-width:980px;background:#0a1d35;border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);overflow:hidden;animation:pop .35s}
+  .modal-head{display:flex;align-items:center;justify-content:space-between;padding:22px 26px;border-bottom:1px solid var(--line);background:rgba(255,255,255,.02)}
+  .modal-head h3{font-size:1.3rem;display:flex;align-items:center;gap:10px}
+  .modal-head .x{cursor:pointer;width:38px;height:38px;border-radius:10px;display:grid;place-items:center;border:1px solid var(--line);color:var(--chrome);transition:.2s}
+  .modal-head .x:hover{border-color:var(--orange);color:var(--orange)}
+  .modal-body{padding:26px}
+  .login-box{max-width:360px;margin:20px auto;text-align:center}
+  .login-box p{color:var(--chrome-2);margin-bottom:18px}
+  .crm-toolbar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:18px}
+  .crm-kpis{display:flex;gap:12px;flex-wrap:wrap}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 16px;text-align:center;min-width:90px}
+  .kpi b{display:block;font-size:1.5rem;color:var(--cyan)}
+  .kpi span{font-size:.74rem;color:var(--chrome-2);text-transform:uppercase;letter-spacing:.08em}
+  .crm-actions{display:flex;gap:10px}
+  .btn-sm{padding:9px 16px;font-size:.85rem;border-radius:10px}
+  .crm-table-wrap{overflow:auto;border:1px solid var(--line);border-radius:14px;max-height:52vh}
+  table.crm{width:100%;border-collapse:collapse;font-size:.88rem;min-width:760px}
+  table.crm th{position:sticky;top:0;background:#0c2444;text-align:left;padding:13px 14px;font-size:.74rem;text-transform:uppercase;letter-spacing:.07em;color:var(--chrome-2);border-bottom:1px solid var(--line)}
+  table.crm td{padding:12px 14px;border-bottom:1px solid rgba(120,180,255,.08);vertical-align:top}
+  table.crm tr:hover td{background:rgba(30,200,255,.04)}
+  .pill{font-size:.72rem;font-weight:700;padding:4px 11px;border-radius:999px;border:1px solid;text-transform:capitalize}
+  .pill.new{color:#1ec8ff;border-color:rgba(30,200,255,.4);background:rgba(30,200,255,.08)}
+  .pill.contacted{color:#ffc23d;border-color:rgba(255,194,61,.4);background:rgba(255,194,61,.08)}
+  .pill.done{color:#25d366;border-color:rgba(37,211,102,.4);background:rgba(37,211,102,.08)}
+  .crm select.status{padding:6px 9px;font-size:.8rem;border-radius:8px;background:rgba(255,255,255,.05);color:var(--ink);border:1px solid var(--line)}
+  .crm select.status option{background:var(--navy-2)}
+  .crm .note-in{width:100%;min-width:130px;padding:7px 9px;font-size:.82rem;border-radius:8px;background:rgba(255,255,255,.04);color:var(--ink);border:1px solid var(--line)}
+  .crm .del{cursor:pointer;color:var(--chrome-2);font-weight:700;transition:.2s}
+  .crm .del:hover{color:var(--orange)}
+  .empty{text-align:center;padding:50px 20px;color:var(--chrome-2)}
+  .urgent-y{color:var(--orange);font-weight:700}
+
+  /* ===== RESPONSIVE ===== */
+  @media(max-width:980px){
+    .hero-inner{grid-template-columns:1fr;gap:30px}
+    .hero-visual{height:340px;order:-1}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .svc-grid{grid-template-columns:repeat(2,1fr)}
+    .split{grid-template-columns:1fr;gap:34px}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .tgrid{grid-template-columns:1fr}
+    .contact-grid{grid-template-columns:1fr;gap:30px}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .nav-links,.nav-phone{display:none}
+    .burger{display:flex}
+    .nav-links.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:rgba(6,26,51,.97);backdrop-filter:blur(14px);padding:14px 24px;border-bottom:1px solid var(--line)}
+    .nav-links.open a{padding:13px 0;border-bottom:1px solid var(--line)}
+  }
+  @media(max-width:560px){
+    .svc-grid{grid-template-columns:1fr}
+    .stats{grid-template-columns:1fr 1fr}
+    .form-row{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .hero h1{font-size:2.1rem}
+  }
+  @media(prefers-reduced-motion:reduce){*{animation-duration:.001ms!important;transition-duration:.001ms!important}}
+</style>
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a href="#home" class="logo" aria-label="ProFlow Plumbing">
+      <svg class="mark" viewBox="0 0 48 48" fill="none">
+        <circle cx="24" cy="24" r="22" stroke="#1ec8ff" stroke-width="2.4" opacity=".35"/>
+        <path d="M14 30c0-7 4-12 10-12 4 0 6 2.5 6 6s-2.5 5-5 5c-1.8 0-3-1.1-3-2.6" stroke="#1ec8ff" stroke-width="2.6" stroke-linecap="round"/>
+        <circle cx="31" cy="18" r="2.4" fill="#1ec8ff"/>
+      </svg>
+      Pro<b>Flow</b>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#services">Services</a>
+      <a href="#why">Why Us</a>
+      <a href="#process">Process</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="tel:+15551234567" class="nav-phone">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 005 5L14 13l5 2v3a2 2 0 01-2 2A15 15 0 013 6a2 2 0 012-2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        (555) 123-4567
+      </a>
+      <a href="#contact" class="btn btn-primary" style="padding:11px 20px;font-size:.92rem">Book Now</a>
+      <div class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></div>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <div class="hero-grid"></div>
+    <!-- ambient SVG: flowing pipes + droplets -->
+    <svg id="ambient" style="position:absolute;inset:0;width:100%;height:100%" preserveAspectRatio="xMidYMid slice" viewBox="0 0 1440 900" fill="none" aria-hidden="true">
+      <path class="flow" d="M-50 220 C 300 160, 520 360, 820 300 S 1300 180, 1500 280" stroke="rgba(30,200,255,.35)" stroke-width="2.5"/>
+      <path class="flow" d="M-50 520 C 280 460, 560 640, 880 560 S 1280 460, 1500 540" stroke="rgba(30,200,255,.22)" stroke-width="2"/>
+      <path class="flow" d="M-50 740 C 320 700, 600 820, 900 760 S 1320 700, 1500 760" stroke="rgba(120,180,255,.16)" stroke-width="1.6"/>
+      <g id="droplets"></g>
+    </svg>
+  </div>
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <span class="eyebrow reveal"><span class="dot"></span> Licensed • Insured • Available 24/7</span>
+      <h1 class="reveal d1">When pipes fail,<br><span class="grad">ProFlow shows up.</span></h1>
+      <p class="lead reveal d2">America's trusted emergency &amp; residential plumbers. Upfront pricing, same-day service, and master technicians who treat your home like their own.</p>
+      <div class="hero-actions reveal d3">
+        <a href="#contact" class="btn btn-primary">Get a Free Quote
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#services" class="btn btn-ghost">View Services</a>
+      </div>
+      <div class="hero-trust reveal d4">
+        <div class="t"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2l2.4 5 5.6.8-4 4 1 5.6L12 19l-5 2.4 1-5.6-4-4 5.6-.8z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg> 4.9/5 (1,200+ reviews)</div>
+        <div class="t"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Same-Day Service</div>
+        <div class="t"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg> Workmanship Guarantee</div>
+      </div>
+    </div>
+    <div class="hero-visual reveal d3">
+      <!-- animated plumber/water hero illustration -->
+      <svg viewBox="0 0 460 460" fill="none" style="width:100%;height:100%">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#1ec8ff"/><stop offset="1" stop-color="#0e3a6b"/>
+          </linearGradient>
+          <linearGradient id="gchrome" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#f4f8ff"/><stop offset=".5" stop-color="#9fb3c8"/><stop offset="1" stop-color="#5b7088"/>
+          </linearGradient>
+        </defs>
+        <circle cx="230" cy="230" r="200" fill="url(#g1)" opacity=".10"/>
+        <circle class="ringspin" cx="230" cy="230" r="178" stroke="rgba(30,200,255,.35)" stroke-width="1.5" stroke-dasharray="6 14"/>
+        <circle class="ringspin2" cx="230" cy="230" r="150" stroke="rgba(120,180,255,.25)" stroke-width="1" stroke-dasharray="2 10"/>
+        <!-- big wrench -->
+        <g class="wrench">
+          <path d="M250 150a40 40 0 00-54 50l-70 70a18 18 0 0025 25l70-70a40 40 0 0054-50l-26 26-22-6-6-22z" fill="url(#gchrome)" stroke="#dfe9f5" stroke-width="2"/>
+        </g>
+        <!-- pipe + valve -->
+        <g>
+          <rect x="120" y="300" width="220" height="34" rx="8" fill="url(#gchrome)"/>
+          <rect x="150" y="290" width="26" height="54" rx="5" fill="#7e94ab"/>
+          <rect x="284" y="290" width="26" height="54" rx="5" fill="#7e94ab"/>
+          <circle class="valve" cx="230" cy="317" r="26" fill="#0e3a6b" stroke="#1ec8ff" stroke-width="3"/>
+          <path d="M230 300v34M213 317h34" stroke="#1ec8ff" stroke-width="3" stroke-linecap="round"/>
+        </g>
+        <!-- drip -->
+        <g id="heroDrip"></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EMERGENCY STRIP ================= -->
+<div class="estrip">
+  <div class="wrap">
+    <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 005 5L14 13l5 2v3a2 2 0 01-2 2A15 15 0 013 6a2 2 0 012-2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
+    <b>Burst pipe? Flooding? No hot water?</b> We answer 24/7 — call <a href="tel:+15551234567">(555) 123-4567</a> for emergency dispatch.
+  </div>
+</div>
+
+<!-- ================= STATS ================= -->
+<section class="sec" style="padding:80px 0">
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat reveal"><div class="num" data-count="18">0</div><div class="lbl">Years in Business</div></div>
+      <div class="stat reveal d1"><div class="num" data-count="45000" data-suffix="+">0</div><div class="lbl">Jobs Completed</div></div>
+      <div class="stat reveal d2"><div class="num" data-count="60" data-suffix=" min">0</div><div class="lbl">Avg. Response</div></div>
+      <div class="stat reveal d3"><div class="num" data-count="100" data-suffix="%">0</div><div class="lbl">Satisfaction Goal</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="sec" id="services" style="padding-top:40px">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow"><span class="dot"></span> What We Do</span>
+      <h2>Every Plumbing Service<br>Under One Roof</h2>
+      <p>From a dripping faucet to a full repipe — residential and emergency, done right the first time.</p>
+    </div>
+    <div class="svc-grid">
+
+      <div class="svc emergency reveal">
+        <span class="tag">24/7</span>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2L3 14h7l-1 8 11-13h-7z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+        <h3>Emergency Plumbing</h3>
+        <p>Burst pipes, flooding, sewage backups & gas leaks. Rapid dispatch, day or night, weekends & holidays.</p>
+      </div>
+
+      <div class="svc reveal d1">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3c4 5 6 8 6 11a6 6 0 11-12 0c0-3 2-6 6-11z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+        <h3>Leak Detection & Repair</h3>
+        <p>Hidden leaks, slab leaks, dripping joints — we find them fast and fix them for good, no guesswork.</p>
+      </div>
+
+      <div class="svc reveal d2">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none"><path d="M5 7h14M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2M7 7l1 12a2 2 0 002 2h4a2 2 0 002-2l1-12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Drain Cleaning</h3>
+        <p>Clogged sinks, showers & main lines cleared with hydro-jetting and camera inspection.</p>
+      </div>
+
+      <div class="svc reveal d3">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none"><rect x="6" y="3" width="12" height="18" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v4M10 14h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+        <h3>Water Heaters</h3>
+        <p>Repair, replacement & tankless installs. Restore hot water fast with energy-efficient units.</p>
+      </div>
+
+      <div class="svc reveal d4">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none"><path d="M4 10h10a4 4 0 014 4v6M4 6h6M14 6h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Pipe Repair & Repiping</h3>
+        <p>Corroded, frozen or leaking pipes replaced with durable copper or PEX — whole-home repipes too.</p>
+      </div>
+
+      <div class="svc reveal d5">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none"><path d="M9 21V10l3-7 3 7v11M6 21h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Faucets & Fixtures</h3>
+        <p>Faucet, sink, shower & garbage disposal installs and repairs — upgrade your kitchen and bath.</p>
+      </div>
+
+      <div class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none"><path d="M6 4h9l3 4v12a1 1 0 01-1 1H6a1 1 0 01-1-1V5a1 1 0 011-1z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 13c0 2 1.5 3 3 3s3-1 3-3-3-5-3-5-3 3-3 5z" stroke="currentColor" stroke-width="1.6"/></svg></div>
+        <h3>Toilet Repair & Install</h3>
+        <p>Running, clogged or leaking toilets fixed; new low-flow models installed same day.</p>
+      </div>
+
+      <div class="svc reveal d1">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-5-7-11a7 7 0 0114 0c0 6-7 11-7 11z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.4" stroke="currentColor" stroke-width="1.6"/></svg></div>
+        <h3>Sump Pumps</h3>
+        <p>Installation, testing & repair to keep basements dry and protect against costly flood damage.</p>
+      </div>
+
+      <div class="svc reveal d2">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.8"/><path d="M12 8v4l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+        <h3>Maintenance Plans</h3>
+        <p>Annual inspections & priority scheduling to catch small problems before they become big bills.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY US ================= -->
+<section class="sec" id="why">
+  <div class="wrap split">
+    <div class="reveal">
+      <span class="eyebrow"><span class="dot"></span> Why ProFlow</span>
+      <h2 style="font-size:clamp(1.8rem,3.6vw,2.7rem);margin:16px 0 10px">Plumbers you can<br>actually trust.</h2>
+      <p style="color:var(--chrome)">No surprise fees. No mess left behind. Just clean, code-compliant work backed by a written guarantee.</p>
+      <div class="why-list">
+        <div class="why-item">
+          <div class="wi"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V5z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div><h4>Licensed & Insured</h4><p>Fully licensed master plumbers and background-checked technicians on every job.</p></div>
+        </div>
+        <div class="why-item">
+          <div class="wi"><svg viewBox="0 0 24 24" fill="none"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+          <div><h4>Upfront Flat Pricing</h4><p>You approve the price before we start. No hourly surprises, ever.</p></div>
+        </div>
+        <div class="why-item">
+          <div class="wi"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+          <div><h4>On-Time, Every Time</h4><p>We respect your schedule with tight arrival windows and live tech tracking.</p></div>
+        </div>
+        <div class="why-item">
+          <div class="wi"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div><h4>Workmanship Guarantee</h4><p>If it's not right, we make it right — parts and labor warranty in writing.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="visual-card reveal d2">
+      <svg viewBox="0 0 460 440" fill="none" style="width:100%;height:100%">
+        <defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e3a6b"/><stop offset="1" stop-color="#04101f"/></linearGradient></defs>
+        <rect width="460" height="440" fill="url(#g2)"/>
+        <g opacity=".5">
+          <line x1="0" y1="110" x2="460" y2="110" stroke="rgba(120,180,255,.1)"/>
+          <line x1="0" y1="220" x2="460" y2="220" stroke="rgba(120,180,255,.1)"/>
+          <line x1="0" y1="330" x2="460" y2="330" stroke="rgba(120,180,255,.1)"/>
+        </g>
+        <!-- pipe network -->
+        <path class="draw" d="M60 360 V200 H200 V120 H400" stroke="#1ec8ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path class="draw" d="M200 200 V330 H360" stroke="rgba(30,200,255,.5)" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="60" cy="360" r="12" fill="#0a2647" stroke="#1ec8ff" stroke-width="4"/>
+        <circle cx="400" cy="120" r="12" fill="#0a2647" stroke="#1ec8ff" stroke-width="4"/>
+        <circle cx="360" cy="330" r="10" fill="#0a2647" stroke="rgba(30,200,255,.6)" stroke-width="4"/>
+        <circle class="pulse-dot" cx="200" cy="200" r="9" fill="#1ec8ff"/>
+        <!-- badge -->
+        <g transform="translate(300 250)">
+          <circle r="56" fill="rgba(30,200,255,.1)" stroke="#1ec8ff" stroke-width="2"/>
+          <text x="0" y="-6" text-anchor="middle" fill="#1ec8ff" font-size="30" font-weight="800">100%</text>
+          <text x="0" y="20" text-anchor="middle" fill="#9fb3c8" font-size="12" font-weight="600">GUARANTEED</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROCESS ================= -->
+<section class="sec" id="process">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow"><span class="dot"></span> Simple Process</span>
+      <h2>Help in 4 Easy Steps</h2>
+      <p>From your first call to a clean finish — here's exactly how it works.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="sic"><svg viewBox="0 0 24 24" fill="none"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 005 5L14 13l5 2v3a2 2 0 01-2 2A15 15 0 013 6a2 2 0 012-2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></div>
+        <div class="n">STEP 01</div><h4>Call or Book</h4><p>Reach us 24/7 by phone, WhatsApp or the form. We confirm an arrival window.</p>
+      </div>
+      <div class="step reveal d1">
+        <div class="sic"><svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M21 21l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+        <div class="n">STEP 02</div><h4>Diagnose</h4><p>A master tech inspects, explains the issue, and gives a flat upfront price.</p>
+      </div>
+      <div class="step reveal d2">
+        <div class="sic"><svg viewBox="0 0 24 24" fill="none"><path d="M14 4l6 6-9 9H5v-6z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></div>
+        <div class="n">STEP 03</div><h4>We Fix It</h4><p>Approved? We get to work with quality parts and leave the area spotless.</p>
+      </div>
+      <div class="step reveal d3">
+        <div class="sic"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="n">STEP 04</div><h4>Guaranteed</h4><p>Final walkthrough plus a written warranty on parts and labor. Done right.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+<section class="sec" id="reviews">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow"><span class="dot"></span> Happy Customers</span>
+      <h2>Trusted Across America</h2>
+      <p>Over 1,200 five-star reviews from homeowners just like you.</p>
+    </div>
+    <div class="tgrid">
+      <div class="tcard reveal">
+        <div class="stars">★★★★★</div>
+        <p>"Water heater died on a Sunday night. ProFlow had a tech here in under an hour and hot water back by morning. Lifesavers."</p>
+        <div class="who"><div class="av">SM</div><div><b>Sarah M.</b><span>Austin, TX</span></div></div>
+      </div>
+      <div class="tcard reveal d1">
+        <div class="stars">★★★★★</div>
+        <p>"Honest pricing and no upsell. They found the slab leak fast, quoted it flat, and cleaned up better than they found it."</p>
+        <div class="who"><div class="av">DR</div><div><b>David R.</b><span>Phoenix, AZ</span></div></div>
+      </div>
+      <div class="tcard reveal d2">
+        <div class="stars">★★★★★</div>
+        <p>"Booked through WhatsApp in two minutes. Friendly, professional, on time. ProFlow is the only plumber we'll call now."</p>
+        <div class="who"><div class="av">LC</div><div><b>Linda C.</b><span>Denver, CO</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT + CRM FORM ================= -->
+<section class="sec contact" id="contact">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow"><span class="dot"></span> Get In Touch</span>
+      <h2>Request Your Free Quote</h2>
+      <p>Tell us what's going on. We'll get back to you fast — usually within the hour.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="form-card reveal">
+        <form id="leadForm">
+          <div class="form-row">
+            <div class="field"><label>Full Name *</label><input name="name" required placeholder="Jane Doe"></div>
+            <div class="field"><label>Phone *</label><input name="phone" required placeholder="(555) 000-0000"></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label>Email</label><input name="email" type="email" placeholder="jane@email.com"></div>
+            <div class="field"><label>City / Zip</label><input name="location" placeholder="Austin, 78701"></div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label>Service Needed *</label>
+              <select name="service" required>
+                <option value="">Select a service…</option>
+                <option>Emergency Plumbing</option>
+                <option>Leak Detection & Repair</option>
+                <option>Drain Cleaning</option>
+                <option>Water Heater</option>
+                <option>Pipe Repair / Repiping</option>
+                <option>Faucets & Fixtures</option>
+                <option>Toilet Repair / Install</option>
+                <option>Sump Pump</option>
+                <option>Maintenance Plan</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>Urgency</label>
+              <select name="urgency">
+                <option value="Standard">Standard — schedule it</option>
+                <option value="Urgent">Urgent — today please</option>
+                <option value="Emergency">🚨 Emergency — now!</option>
+              </select>
+            </div>
+          </div>
+          <div class="field"><label>Describe the problem</label><textarea name="message" placeholder="e.g. Kitchen sink is leaking under the cabinet…"></textarea></div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">Send My Request
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <p style="text-align:center;color:var(--chrome-2);font-size:.82rem;margin-top:12px">🔒 Your info stays private. No spam, ever.</p>
+        </form>
+        <div class="form-ok" id="formOk">
+          <div class="ok-ic"><svg width="36" height="36" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#25d366" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h3 style="margin-bottom:8px">Request Received!</h3>
+          <p style="color:var(--chrome)">Thanks — a ProFlow dispatcher will call you shortly. For emergencies, tap the WhatsApp button to chat right now.</p>
+          <button class="btn btn-ghost" style="margin-top:18px" onclick="resetForm()">Send Another</button>
+        </div>
+      </div>
+      <div class="contact-info reveal d2">
+        <div class="ci-item">
+          <div class="cii"><svg viewBox="0 0 24 24" fill="none"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 005 5L14 13l5 2v3a2 2 0 01-2 2A15 15 0 013 6a2 2 0 012-2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+          <div><b>(555) 123-4567</b><span>24/7 emergency line</span></div>
+        </div>
+        <a class="ci-item" href="https://wa.me/15551234567" target="_blank" rel="noopener">
+          <div class="cii" style="background:rgba(37,211,102,.14);border-color:rgba(37,211,102,.3)"><svg viewBox="0 0 24 24" fill="currentColor" style="color:#25d366"><path d="M12 2a10 10 0 00-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1012 2zm0 18a8 8 0 01-4.1-1.1l-.3-.2-2.8.8.8-2.8-.2-.3A8 8 0 1112 20zm4.4-6c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.5 6.5 0 01-3.2-2.8c-.2-.4.2-.4.6-1.2.1-.1 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3A3 3 0 006 9.3c0 1.8 1.3 3.5 1.5 3.8.2.2 2.6 4 6.3 5.3 2.3.8 2.6.5 3.1.5.6 0 1.6-.7 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.2-.3-.2-.5-.3z"/></svg></div>
+          <div><b>WhatsApp Us</b><span>Chat with a plumber now</span></div>
+        </a>
+        <div class="ci-item">
+          <div class="cii"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+          <div><b>service@proflow.com</b><span>Quotes & scheduling</span></div>
+        </div>
+        <div class="ci-item">
+          <div class="cii"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+          <div><b>Open 24 / 7 / 365</b><span>Nights, weekends & holidays</span></div>
+        </div>
+        <div class="ci-item">
+          <div class="cii"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-5-7-11a7 7 0 0114 0c0 6-7 11-7 11z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.4" stroke="currentColor" stroke-width="1.6"/></svg></div>
+          <div><b>Serving 40+ US Cities</b><span>Find your local ProFlow team</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="#home" class="logo" style="margin-bottom:14px"><svg class="mark" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" stroke="#1ec8ff" stroke-width="2.4" opacity=".35"/><path d="M14 30c0-7 4-12 10-12 4 0 6 2.5 6 6s-2.5 5-5 5c-1.8 0-3-1.1-3-2.6" stroke="#1ec8ff" stroke-width="2.6" stroke-linecap="round"/><circle cx="31" cy="18" r="2.4" fill="#1ec8ff"/></svg>Pro<b>Flow</b></a>
+        <p style="max-width:280px">America's trusted 24/7 plumbing experts. Licensed, insured, and guaranteed — for every drip, clog and burst.</p>
+      </div>
+      <div>
+        <h5>Services</h5>
+        <a href="#services">Emergency Plumbing</a>
+        <a href="#services">Drain Cleaning</a>
+        <a href="#services">Water Heaters</a>
+        <a href="#services">Leak Repair</a>
+        <a href="#services">Repiping</a>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <a href="#why">Why ProFlow</a>
+        <a href="#process">Our Process</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <p>(555) 123-4567</p>
+        <p>service@proflow.com</p>
+        <p>Open 24/7/365</p>
+        <a href="https://wa.me/15551234567" target="_blank" rel="noopener" style="color:#25d366">WhatsApp Us →</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 ProFlow Plumbing. Demo website. All rights reserved.</span>
+      <span class="admin-link" id="adminLink">Staff Login</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= WHATSAPP FLOAT + POPUP ================= -->
+<div class="wa-pop" id="waPop">
+  <div class="wa-top">
+    <div class="av"><svg width="24" height="24" viewBox="0 0 24 24" fill="#25d366"><path d="M12 2a10 10 0 00-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1012 2z"/></svg></div>
+    <div><b>ProFlow Plumbing</b><br><span>● Online — replies in minutes</span></div>
+  </div>
+  <div class="wa-body">
+    <div class="bubble">👋 Hi! Got a plumbing emergency or need a quote? Message us on WhatsApp — a real plumber will reply right away.</div>
+    <a class="wa-send" href="https://wa.me/15551234567?text=Hi%20ProFlow!%20I%20need%20help%20with%20a%20plumbing%20issue." target="_blank" rel="noopener">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1012 2z"/></svg>
+      Start Chat
+    </a>
+  </div>
+</div>
+<div class="wa-float" id="waFloat" aria-label="Chat on WhatsApp">
+  <span class="wa-badge">1</span>
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1012 2zm0 18a8 8 0 01-4.1-1.1l-.3-.2-2.8.8.8-2.8-.2-.3A8 8 0 1112 20zm4.4-6c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.5 6.5 0 01-3.2-2.8c-.2-.4.2-.4.6-1.2.1-.1 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3A3 3 0 006 9.3c0 1.8 1.3 3.5 1.5 3.8.2.2 2.6 4 6.3 5.3 2.3.8 2.6.5 3.1.5.6 0 1.6-.7 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.2-.3-.2-.5-.3z"/></svg>
+</div>
+
+<!-- ================= CRM ADMIN MODAL ================= -->
+<div class="modal" id="adminModal">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h3><svg width="22" height="22" viewBox="0 0 24 24" fill="none" style="color:#1ec8ff"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M3 9h18M8 4v16" stroke="currentColor" stroke-width="1.8"/></svg> ProFlow CRM — Leads</h3>
+      <div class="x" id="closeAdmin">✕</div>
+    </div>
+    <div class="modal-body">
+      <!-- login -->
+      <div class="login-box" id="loginBox">
+        <div class="cii" style="width:60px;height:60px;margin:0 auto 16px;border-radius:15px;display:grid;place-items:center;background:linear-gradient(160deg,rgba(30,200,255,.16),rgba(14,58,107,.2));border:1px solid var(--line)">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" style="color:#1ec8ff"><rect x="5" y="11" width="14" height="9" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M8 11V8a4 4 0 018 0v3" stroke="currentColor" stroke-width="1.8"/></svg>
+        </div>
+        <h3 style="margin-bottom:6px">Staff Login</h3>
+        <p>Enter the admin password to view leads.</p>
+        <input id="adminPass" type="password" placeholder="Password" style="width:100%;padding:13px 15px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--ink);font-size:.96rem;margin-bottom:12px">
+        <button class="btn btn-primary" style="width:100%;justify-content:center" id="loginBtn">Login</button>
+        <p id="loginErr" style="color:var(--orange);font-size:.85rem;margin-top:10px;display:none">Wrong password. Try again.</p>
+        <p style="font-size:.78rem;margin-top:14px;color:var(--chrome-2)">Demo password: <b style="color:var(--cyan)">proflow2024</b></p>
+      </div>
+      <!-- dashboard -->
+      <div id="dashBox" style="display:none">
+        <div class="crm-toolbar">
+          <div class="crm-kpis">
+            <div class="kpi"><b id="kTotal">0</b><span>Total</span></div>
+            <div class="kpi"><b id="kNew">0</b><span>New</span></div>
+            <div class="kpi"><b id="kUrgent">0</b><span>Urgent</span></div>
+            <div class="kpi"><b id="kDone">0</b><span>Done</span></div>
+          </div>
+          <div class="crm-actions">
+            <button class="btn btn-ghost btn-sm" id="exportBtn">⬇ Export CSV</button>
+            <button class="btn btn-ghost btn-sm" id="seedBtn">+ Demo Lead</button>
+            <button class="btn btn-ghost btn-sm" id="clearBtn" style="border-color:rgba(255,107,53,.4);color:var(--orange)">Clear All</button>
+          </div>
+        </div>
+        <div class="crm-table-wrap">
+          <table class="crm">
+            <thead><tr>
+              <th>Date</th><th>Name</th><th>Contact</th><th>Service</th><th>Urgency</th><th>Status</th><th>Notes</th><th></th>
+            </tr></thead>
+            <tbody id="crmBody"></tbody>
+          </table>
+        </div>
+        <div class="empty" id="crmEmpty">No leads yet. Submit the contact form or add a demo lead to see the CRM in action.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ========= CONFIG ========= */
+var ADMIN_PASS = "proflow2024";
+var STORE_KEY  = "proflow_leads";
+
+/* ========= NAV ========= */
+var nav = document.getElementById('nav');
+window.addEventListener('scroll', function(){
+  nav.classList.toggle('scrolled', window.scrollY > 40);
+});
+document.getElementById('burger').addEventListener('click', function(){
+  document.getElementById('navLinks').classList.toggle('open');
+});
+document.querySelectorAll('#navLinks a').forEach(function(a){
+  a.addEventListener('click', function(){ document.getElementById('navLinks').classList.remove('open'); });
+});
+
+/* ========= REVEAL ON SCROLL ========= */
+var io = new IntersectionObserver(function(entries){
+  entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+},{threshold:.14, rootMargin:"0px 0px -8% 0px"});
+document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+/* ========= COUNT-UP STATS ========= */
+function animateCount(el){
+  var target = parseFloat(el.getAttribute('data-count'));
+  var suffix = el.getAttribute('data-suffix') || "";
+  var dur = 1600, start = null;
+  function step(ts){
+    if(!start) start = ts;
+    var p = Math.min((ts-start)/dur, 1);
+    var ease = 1 - Math.pow(1-p, 3);
+    var val = Math.floor(ease * target);
+    el.textContent = val.toLocaleString() + suffix;
+    if(p < 1) requestAnimationFrame(step); else el.textContent = target.toLocaleString() + suffix;
+  }
+  requestAnimationFrame(step);
+}
+var countIO = new IntersectionObserver(function(entries){
+  entries.forEach(function(e){ if(e.isIntersecting){ animateCount(e.target); countIO.unobserve(e.target); } });
+},{threshold:.6});
+document.querySelectorAll('[data-count]').forEach(function(el){ countIO.observe(el); });
+
+/* ========= SVG DRAW-ON-SCROLL (no hardcoded lengths) ========= */
+function setupDraw(){
+  document.querySelectorAll('.draw').forEach(function(path){
+    var len = path.getTotalLength();
+    path.style.strokeDasharray = len;
+    path.style.strokeDashoffset = len;
+    path.style.transition = "stroke-dashoffset 1.8s ease";
+  });
+  document.querySelectorAll('.flow').forEach(function(path){
+    var len = path.getTotalLength();
+    path.style.strokeDasharray = (len*0.12) + " " + (len*0.88);
+    path.style.strokeDashoffset = len;
+    path.style.animation = "flowmove 6s linear infinite";
+  });
+}
+var drawIO = new IntersectionObserver(function(entries){
+  entries.forEach(function(e){
+    if(e.isIntersecting){ e.target.style.strokeDashoffset = "0"; drawIO.unobserve(e.target); }
+  });
+},{threshold:.3});
+setTimeout(function(){
+  setupDraw();
+  document.querySelectorAll('.draw').forEach(function(p){ drawIO.observe(p); });
+}, 80);
+
+/* flow keyframes injected (needs computed length) */
+var styleEl = document.createElement('style');
+styleEl.textContent = "@keyframes flowmove{to{stroke-dashoffset:0}}@keyframes spin{to{transform:rotate(360deg)}}.ringspin{transform-origin:230px 230px;animation:spin 26s linear infinite}.ringspin2{transform-origin:230px 230px;animation:spin 18s linear infinite reverse}.wrench{transform-origin:230px 230px;animation:wobble 5s ease-in-out infinite}@keyframes wobble{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}.valve{transform-origin:230px 317px;animation:spin 9s linear infinite}.pulse-dot{animation:pdot 2s ease-in-out infinite}@keyframes pdot{0%,100%{opacity:.4;r:7}50%{opacity:1;r:11}}";
+document.head.appendChild(styleEl);
+
+/* ========= AMBIENT DROPLETS ========= */
+(function(){
+  var g = document.getElementById('droplets');
+  if(!g) return;
+  for(var i=0;i<14;i++){
+    var x = Math.random()*1440;
+    var dur = 5+Math.random()*7;
+    var delay = Math.random()*8;
+    var r = 2+Math.random()*3;
+    var c = document.createElementNS("http://www.w3.org/2000/svg","circle");
+    c.setAttribute("cx", x); c.setAttribute("cy", -20); c.setAttribute("r", r);
+    c.setAttribute("fill", "rgba(30,200,255,"+(0.15+Math.random()*0.3)+")");
+    c.style.animation = "drop "+dur+"s linear "+delay+"s infinite";
+    g.appendChild(c);
+  }
+  var ds = document.createElement('style');
+  ds.textContent = "@keyframes drop{0%{transform:translateY(0);opacity:0}10%{opacity:1}100%{transform:translateY(960px);opacity:0}}";
+  document.head.appendChild(ds);
+})();
+
+/* ========= HERO VALVE DRIP ========= */
+(function(){
+  var g = document.getElementById('heroDrip');
+  if(!g) return;
+  for(var i=0;i<3;i++){
+    var c = document.createElementNS("http://www.w3.org/2000/svg","circle");
+    c.setAttribute("cx", 230); c.setAttribute("cy", 343); c.setAttribute("r", 4);
+    c.setAttribute("fill", "#1ec8ff");
+    c.style.animation = "herodrip 2.4s ease-in "+(i*0.8)+"s infinite";
+    g.appendChild(c);
+  }
+  var s = document.createElement('style');
+  s.textContent = "@keyframes herodrip{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(90px);opacity:0}}";
+  document.head.appendChild(s);
+})();
+
+/* ========= WHATSAPP POPUP ========= */
+var waPop = document.getElementById('waPop');
+var waOpen = false;
+document.getElementById('waFloat').addEventListener('click', function(){
+  waOpen = !waOpen; waPop.classList.toggle('show', waOpen);
+});
+setTimeout(function(){ if(!waOpen){ waPop.classList.add('show'); waOpen=true;
+  setTimeout(function(){ if(waOpen){ waPop.classList.remove('show'); waOpen=false; } }, 6000);
+}}, 4000);
+
+/* ========= LEAD FORM → CRM ========= */
+function getLeads(){ try{ return JSON.parse(localStorage.getItem(STORE_KEY)) || []; }catch(e){ return []; } }
+function saveLeads(arr){ localStorage.setItem(STORE_KEY, JSON.stringify(arr)); }
+
+document.getElementById('leadForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var f = e.target;
+  var lead = {
+    id: Date.now(),
+    date: new Date().toLocaleString('en-US',{month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'}),
+    name: f.name.value.trim(),
+    phone: f.phone.value.trim(),
+    email: f.email.value.trim(),
+    location: f.location.value.trim(),
+    service: f.service.value,
+    urgency: f.urgency.value,
+    message: f.message.value.trim(),
+    status: "new",
+    notes: ""
+  };
+  var leads = getLeads(); leads.unshift(lead); saveLeads(leads);
+  f.style.display = "none";
+  document.getElementById('formOk').classList.add('show');
+});
+function resetForm(){
+  var f = document.getElementById('leadForm');
+  f.reset(); f.style.display = "block";
+  document.getElementById('formOk').classList.remove('show');
+}
+
+/* ========= ADMIN / CRM ========= */
+var adminModal = document.getElementById('adminModal');
+function openAdmin(){ adminModal.classList.add('show'); }
+function closeAdmin(){ adminModal.classList.remove('show'); }
+document.getElementById('adminLink').addEventListener('click', openAdmin);
+document.getElementById('closeAdmin').addEventListener('click', closeAdmin);
+adminModal.addEventListener('click', function(e){ if(e.target===adminModal) closeAdmin(); });
+
+document.getElementById('loginBtn').addEventListener('click', tryLogin);
+document.getElementById('adminPass').addEventListener('keydown', function(e){ if(e.key==='Enter') tryLogin(); });
+function tryLogin(){
+  var v = document.getElementById('adminPass').value;
+  if(v === ADMIN_PASS){
+    document.getElementById('loginBox').style.display="none";
+    document.getElementById('dashBox').style.display="block";
+    renderCRM();
+  } else {
+    document.getElementById('loginErr').style.display="block";
+  }
+}
+
+function statusPill(s){ return '<span class="pill '+s+'">'+s+'</span>'; }
+
+function renderCRM(){
+  var leads = getLeads();
+  var body = document.getElementById('crmBody');
+  var empty = document.getElementById('crmEmpty');
+  body.innerHTML = "";
+  if(!leads.length){ empty.style.display="block"; } else { empty.style.display="none"; }
+
+  var nNew=0,nUrg=0,nDone=0;
+  leads.forEach(function(l){
+    if(l.status==="new") nNew++;
+    if(l.status==="done") nDone++;
+    if(l.urgency==="Urgent"||l.urgency==="Emergency") nUrg++;
+    var urg = (l.urgency==="Emergency"||l.urgency==="Urgent") ? '<span class="urgent-y">'+l.urgency+'</span>' : l.urgency;
+    var contact = (l.phone||"") + (l.email? '<br><span style="color:var(--chrome-2);font-size:.8rem">'+l.email+'</span>':"") + (l.location? '<br><span style="color:var(--chrome-2);font-size:.8rem">'+l.location+'</span>':"");
+    var tr = document.createElement('tr');
+    tr.innerHTML =
+      '<td style="white-space:nowrap;color:var(--chrome-2)">'+l.date+'</td>'+
+      '<td><b>'+esc(l.name)+'</b>'+(l.message?'<br><span style="color:var(--chrome-2);font-size:.8rem">'+esc(l.message)+'</span>':'')+'</td>'+
+      '<td>'+esc(contact)+'</td>'+
+      '<td>'+esc(l.service)+'</td>'+
+      '<td>'+urg+'</td>'+
+      '<td><select class="status" data-id="'+l.id+'">'+
+        opt("new",l.status)+opt("contacted",l.status)+opt("done",l.status)+
+      '</select></td>'+
+      '<td><input class="note-in" data-id="'+l.id+'" value="'+esc(l.notes||"")+'" placeholder="Add note…"></td>'+
+      '<td><span class="del" data-id="'+l.id+'">✕</span></td>';
+    body.appendChild(tr);
+  });
+
+  document.getElementById('kTotal').textContent = leads.length;
+  document.getElementById('kNew').textContent = nNew;
+  document.getElementById('kUrgent').textContent = nUrg;
+  document.getElementById('kDone').textContent = nDone;
+
+  body.querySelectorAll('select.status').forEach(function(sel){
+    sel.addEventListener('change', function(){ updateLead(+sel.getAttribute('data-id'),'status',sel.value); renderCRM(); });
+  });
+  body.querySelectorAll('input.note-in').forEach(function(inp){
+    inp.addEventListener('change', function(){ updateLead(+inp.getAttribute('data-id'),'notes',inp.value); });
+  });
+  body.querySelectorAll('.del').forEach(function(d){
+    d.addEventListener('click', function(){ if(confirm('Delete this lead?')){ deleteLead(+d.getAttribute('data-id')); renderCRM(); } });
+  });
+}
+function opt(val,cur){ return '<option value="'+val+'"'+(val===cur?' selected':'')+'>'+val+'</option>'; }
+function esc(s){ return (s||"").toString().replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+function updateLead(id,key,val){ var l=getLeads(); for(var i=0;i<l.length;i++){ if(l[i].id===id){ l[i][key]=val; break; } } saveLeads(l); }
+function deleteLead(id){ saveLeads(getLeads().filter(function(l){return l.id!==id;})); }
+
+document.getElementById('clearBtn').addEventListener('click', function(){
+  if(confirm('Delete ALL leads? This cannot be undone.')){ saveLeads([]); renderCRM(); }
+});
+document.getElementById('seedBtn').addEventListener('click', function(){
+  var demos = [
+    {name:"Mike Johnson",phone:"(512) 555-0142",email:"mike@email.com",location:"Austin, 78704",service:"Emergency Plumbing",urgency:"Emergency",message:"Pipe burst under kitchen sink, water everywhere!"},
+    {name:"Emily Carter",phone:"(602) 555-0188",email:"emily.c@email.com",location:"Phoenix, 85001",service:"Water Heater",urgency:"Urgent",message:"No hot water since this morning."},
+    {name:"Robert Lee",phone:"(303) 555-0123",email:"",location:"Denver, 80202",service:"Drain Cleaning",urgency:"Standard",message:"Slow shower drain for a week."}
+  ];
+  var d = demos[Math.floor(Math.random()*demos.length)];
+  var leads = getLeads();
+  leads.unshift({id:Date.now(),date:new Date().toLocaleString('en-US',{month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'}),status:"new",notes:"",name:d.name,phone:d.phone,email:d.email,location:d.location,service:d.service,urgency:d.urgency,message:d.message});
+  saveLeads(leads); renderCRM();
+});
+document.getElementById('exportBtn').addEventListener('click', function(){
+  var leads = getLeads();
+  if(!leads.length){ alert('No leads to export.'); return; }
+  var head = ["Date","Name","Phone","Email","Location","Service","Urgency","Status","Notes","Message"];
+  var rows = leads.map(function(l){
+    return [l.date,l.name,l.phone,l.email,l.location,l.service,l.urgency,l.status,l.notes,l.message]
+      .map(function(c){ return '"'+(c||"").toString().replace(/"/g,'""')+'"'; }).join(",");
+  });
+  var csv = head.join(",")+"\n"+rows.join("\n");
+  var blob = new Blob([csv],{type:"text/csv"});
+  var a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = "proflow-leads.csv";
+  a.click();
+});
+</script>
+</body>
+</html>
